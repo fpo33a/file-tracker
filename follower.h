@@ -28,7 +28,8 @@ struct follower
 int follower_init(
         struct follower *f,
         const char *input,
-        const char *output);
+        const char *output,
+        const char *state);
 
 void follower_close(
         struct follower *f);
